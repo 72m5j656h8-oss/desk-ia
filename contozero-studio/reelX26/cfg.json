@@ -1,0 +1,11 @@
+{"badge":"TRADE DEL GIORNO","sub":"NAS100 · 1 dic",
+"charts":[{"img":"reelX26/oggi.png","crop":[440,1340],"from":0,"mask":[[750,0,924,2000],[612,598,924,654]],"reveal":[[0,0,520],[1,0.2,600]]}],
+"ov":[
+{"l":1,"at":0.6,"svg":"<path d='M 600 560 L 600 760' stroke='#ff5a6a' stroke-width='10' stroke-linecap='round'/><polygon points='584,748 616,748 600,775' fill='#ff5a6a'/><rect x='440' y='520' width='130' height='46' rx='9' fill='#ff5a6a'/><text x='505' y='553' text-anchor='middle' class='lbl' fill='#0b1020'>SHORT</text>"}],
+"stamp":[
+{"l":2,"at":0.3,"to":3,"text":"4 TARGET SU 6","sub":"a novembre","color":"#2fd08a"},
+{"l":3,"at":0.2,"to":5,"text":"NON BASTANO","sub":"il test continua","color":"#F2A93B"},
+{"l":6,"at":0.2,"to":7,"text":"DENTRO","sub":"posizione aperta · non è un segnale","color":"#F2A93B"}],
+"cards":[{"l":5,"at":0.2,"to":6,"color":"#F2A93B","html":"<div class='t'>RISCHIO</div><div>1% del conto</div><div>come sempre</div>"}],
+"hook":["PRIMO GIORNO DI DICEMBRE","<span class='g'>COME SI PARTE?</span>"],
+"open":6,"follow":"SEGUI per l'esito di domani","q":["SÌ","NO"]}
