@@ -1,0 +1,11 @@
+{"rubric":"LEZIONE","sub":"il break even","follow":"SEGUI per la prossima lezione","q":["SÌ","NO"],
+"scenes":[
+"<div class='big c' style='font-size:120px'>BREAK EVEN</div><div class='mid c a' data-at='0.8'>perché non lo uso?</div>",
+"<div class='emo'>💬</div><div class='mid c'>me l'avete chiesto</div><div class='big c a' data-at='0.6'>nei commenti</div>",
+"<svg viewBox='0 0 880 380' style='width:100%'><line x1='20' y1='300' x2='860' y2='300' stroke='#ff5a6a' stroke-width='6' stroke-dasharray='18 10'/><line x1='20' y1='200' x2='860' y2='200' stroke='#eef1f8' stroke-width='6'/><text x='30' y='190' fill='#eef1f8' font-size='34' font-weight='700'>entrata</text><text x='30' y='350' fill='#ff5a6a' font-size='34' font-weight='700'>stop</text><path d='M 600 300 L 600 215' stroke='#F2A93B' stroke-width='10' stroke-linecap='round'/><polygon points='585,225 615,225 600,200' fill='#F2A93B'/></svg><div class='mid c' data-at='1.4'>lo stop sale sul prezzo di <span class='a'>entrata</span></div>",
+"<div class='emo'>🛡️</div><div class='mid c'>se il prezzo torna indietro</div><div class='big c g' data-at='1.2'>perdi zero</div>",
+"<div class='big c'>sembra perfetto</div><div class='big c r' data-at='1.0'>ma ha un costo</div>",
+"<svg viewBox='0 0 880 380' style='width:100%'><line x1='20' y1='220' x2='860' y2='220' stroke='#eef1f8' stroke-width='5' stroke-dasharray='14 10'/><line x1='20' y1='40' x2='860' y2='40' stroke='#2fd08a' stroke-width='6'/><polyline points='20,220 220,120 380,232 560,150 860,40' fill='none' stroke='#F2A93B' stroke-width='10' stroke-linejoin='round'/><circle cx='380' cy='232' r='18' fill='#ff5a6a'/></svg><div class='mid c' data-at='1.2'>torna indietro… poi riparte</div>",
+"<div class='card'>😶 tu sei fuori a zero</div><div class='card' data-at='1.6'>🎯 il trade va a target</div>",
+"<div class='emo'>🧪</div><div class='mid c'>per ora non lo uso</div><div class='big c a' data-at='1.4'>lo sto testando</div><div class='mid c' data-at='2.4'>vi dirò i numeri</div>",
+"<div class='mid c'>Tu lo usi?</div>"]}
