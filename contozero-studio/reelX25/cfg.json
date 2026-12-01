@@ -1,0 +1,11 @@
+{"badge":"TRADE DEL GIORNO","sub":"NAS100 · 30 nov",
+"charts":[{"img":"reelX25/oggi.png","crop":[380,1250],"from":0,"mask":[[750,0,924,2000]],"reveal":[[0,0,520],[1,0.2,640],[2,0.2,675],[4,0.4,750]]}],
+"ov":[
+{"l":2,"at":0.8,"to":5,"svg":"<circle cx='672' cy='600' r='44' fill='none' stroke='#F2A93B' stroke-width='8'/><rect x='430' y='640' width='200' height='46' rx='9' fill='#F2A93B'/><text x='530' y='673' text-anchor='middle' class='lbl' fill='#0b1020'>TARDA SERA</text>"},
+{"l":4,"at":0.6,"to":6,"svg":"<path d='M 692 600 L 692 440' stroke='#ff5a6a' stroke-width='10' stroke-linecap='round'/><polygon points='676,452 708,452 692,425' fill='#ff5a6a'/><rect x='530' y='500' width='130' height='46' rx='9' fill='#ff5a6a'/><text x='595' y='533' text-anchor='middle' class='lbl' fill='#0b1020'>✗ STOP</text>"}],
+"stamp":[
+{"l":3,"at":0.2,"to":4,"text":"NON ENTRO","sub":"troppo tardi","color":"#F2A93B"},
+{"l":5,"at":0.2,"to":7,"text":"−1% RISPARMIATO","sub":"setup non preso","color":"#2fd08a"}],
+"cards":[],
+"hook":["CONFERMA ARRIVATA…","<span class='g'>MA NON SONO ENTRATO</span>"],
+"follow":"SEGUI per il trade di oggi","q":["SÌ","NO"]}
