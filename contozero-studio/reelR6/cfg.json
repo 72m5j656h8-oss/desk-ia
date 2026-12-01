@@ -1,0 +1,12 @@
+{"rubric": "REPORT", "sub": "recap di novembre", "follow": "SEGUI per il diario di dicembre", "q": ["MEGLIO", "PEGGIO"], "scenes": [
+"<div class='emo'>📊</div><div class='big c'>NOVEMBRE</div><div class='mid c a' data-at='0.6'>il primo mese intero</div>",
+"<div class='mid c'>ottobre</div><div class='big c r' data-at='0.6' style='font-size:140px'>−2%</div>",
+"<div class='mid c'>novembre</div><div class='big c g' data-at='1.0' style='font-size:130px'>+6.183 €</div><div class='big c g' data-at='3.4'>+6,31%</div>",
+"<div class='big c'>15 trade</div><div class='card' data-at='0.8'>✅ 7 target</div><div class='card' data-at='1.4'>❌ 8 stop</div>",
+"<div class='mid c'>più stop che target?</div><div class='big c a' data-at='1.8'>1 target vale 2 stop</div>",
+"<div class='mid c'>momento peggiore</div><div class='big c r' data-at='1.2' style='font-size:130px'>−3,96%</div><div class='sm c' data-at='1.8'>dal punto più alto</div>",
+"<img src='reelR6/curve.png' style='width:100%;border-radius:18px'><div class='big c g' data-at='0.3'>la rimonta</div>",
+"<div class='emo'>⚠️</div><div class='mid c'>errore più caro</div><div class='card' data-at='1.4'>2 trade fuori regola</div><div class='big c r' data-at='3.2'>−2%</div>",
+"<div class='mid c'>dicembre</div><div class='big c a' data-at='1.4'>0 trade fuori regola</div>",
+"<div class='mid c'>saldo</div><div class='big c g' data-at='0.4' style='font-size:115px'>104.187 €</div><div class='mid c' data-at='2.0'>conto demo</div>",
+"<div class='mid c'>Dicembre andrà…</div>"]}
