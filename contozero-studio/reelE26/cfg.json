@@ -1,0 +1,12 @@
+{"rubric":"LA SETTIMANA","sub":"30 novembre - 4 dicembre","follow":"SEGUI per l'esito lunedì","q":["SÌ","NO"],
+"scenes":[
+"<div class='emo'>📰</div><div class='big c'>Nasdaq</div><div class='mid c a' data-at='0.6'>30 nov - 4 dic</div>",
+"<div class='mid c'>MARTEDÌ · 🇪🇺 inflazione</div><div class='big c r' style='font-size:150px' data-at='1.4'>3,7%</div><div class='mid c' data-at='3.4'>obiettivo: <span class='a'>2%</span></div>",
+"<div class='emo'>🏭</div><div class='mid c'>industria USA</div><div class='big c g' data-at='1.2'>meglio del previsto</div>",
+"<div class='emo'>🛎️</div><div class='mid c'>GIOVEDÌ · servizi USA</div><div class='big c g' data-at='1.2'>meglio delle attese</div>",
+"<div class='emo'>👀</div><div class='big c a'>e qui viene il bello</div>",
+"<div class='mid c'>VENERDÌ · lavoro USA</div><div class='big c r' style='font-size:150px' data-at='1.8'>−6.000</div><div class='mid c' data-at='2.6'>posti di lavoro</div>",
+"<div class='emo'>📉</div><div class='big c r'>peggio del previsto</div>",
+"<svg viewBox='0 0 880 380' style='width:100%'><polyline points='20,60 200,90 330,70 470,160 600,140 720,280 860,330' fill='none' stroke='#ff5a6a' stroke-width='10' stroke-linejoin='round'/></svg><div class='mid c' data-at='1.2'>Nasdaq venerdì: <span class='r'>oltre −2%</span></div>",
+"<div class='card'>❌ uno stop</div><div class='card' data-at='0.9'>✅ un target</div><div class='card' data-at='2.2'>⏳ uno aperto nel weekend</div>",
+"<div class='mid c'>Lunedì il Nasdaq risale?</div>"]}
