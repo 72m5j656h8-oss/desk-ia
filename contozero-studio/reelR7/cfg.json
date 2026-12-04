@@ -1,0 +1,12 @@
+{"rubric":"REPORT","sub":"30 nov - 4 dic","follow":"SEGUI per l'esito lunedì","q":["SÌ","NO"],
+"scenes":[
+"<div class='emo'>📊</div><div class='big c'>DICEMBRE</div><div class='mid c a' data-at='0.6'>settimana 1</div>",
+"<div class='mid c'>LUNEDÌ</div><div class='big c a' data-at='0.6'>troppo tardi</div><div class='mid c' data-at='2.6'>non preso · solo diario</div>",
+"<div class='mid c'>MARTEDÌ</div><div class='big c r' style='font-size:140px' data-at='0.8'>−1.005 €</div><div class='sm c' data-at='1.2'>stop · rischio 1%</div>",
+"<div class='emo'>🤷</div><div class='mid c'>MERCOLEDÌ</div><div class='big c' data-at='0.8'>nessun setup</div>",
+"<div class='mid c'>GIOVEDÌ</div><div class='big c g' style='font-size:140px' data-at='0.8'>+2.008 €</div><div class='sm c' data-at='1.2'>target · rischio 1%</div>",
+"<div class='emo'>👀</div><div class='big c a'>e qui viene il bello</div>",
+"<div class='emo'>⏳</div><div class='mid c'>VENERDÌ</div><div class='big c a' data-at='1.0'>aperto nel weekend</div>",
+"<img src='reelR7/curve.png' style='width:100%;border-radius:18px'><div class='big c g' data-at='0.8'>+1.002 €</div><div class='mid c g' data-at='2.2'>+0,96%</div>",
+"<div class='mid c'>saldo</div><div class='big c g' style='font-size:115px' data-at='0.4'>105.190 €</div><div class='mid c' data-at='1.6'>conto demo</div>",
+"<div class='mid c'>Lunedì va a target?</div>"]}
