@@ -1,0 +1,10 @@
+{"badge":"TRADE DEL GIORNO","sub":"NAS100 · 2 dic",
+"charts":[{"img":"reelX28/oggi.png","crop":[340,1360],"from":0,"mask":[[750,0,924,2000]],"reveal":[[0,0,345],[2,0,620],[3,0.3,760]]}],
+"ov":[
+{"l":1,"at":0.3,"svg":"<rect x='138' y='543' width='203' height='677' fill='none' stroke='#F2A93B' stroke-width='6' stroke-dasharray='16 9' rx='5'/>"},
+{"l":3,"at":0.4,"svg":"<line x1='138' x2='750' y1='543' y2='543' stroke='#F2A93B' stroke-width='5' stroke-dasharray='14 9'/><circle cx='542' cy='530' r='46' fill='none' stroke='#ff5a6a' stroke-width='8'/><rect x='380' y='420' width='300' height='46' rx='9' fill='#ff5a6a'/><text x='530' y='453' text-anchor='middle' class='lbl' fill='#0b1020'>✗ NO CONFERMA</text>"}],
+"stamp":[
+{"l":6,"at":0.4,"to":8,"text":"NESSUN TRADE","sub":"conto fermo · 0 €","color":"#F2A93B"}],
+"cards":[{"l":4,"at":0.3,"to":6,"color":"#ff5a6a","html":"<div class='t'>L'ERRORE</div><div>😬 entrare lo stesso</div><div>🥱 per noia</div>"}],
+"hook":["IL MERCATO SI MUOVE","<span class='a'>MA IO NON ENTRO</span>"],
+"follow":"SEGUI per il prossimo trade","q":["SÌ","NO"]}

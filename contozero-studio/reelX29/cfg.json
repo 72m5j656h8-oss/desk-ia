@@ -1,0 +1,12 @@
+{"badge":"TRADE DEL GIORNO","sub":"NAS100 · 3 dic",
+"charts":[{"img":"reelX29/oggi.png","crop":[340,1360],"from":0,"mask":[[750,0,924,2000],[612,1220,924,1275]],"reveal":[[0,0,280],[1,0,420],[3,0,470],[6,0,760]]}],
+"ov":[
+{"l":2,"at":0.3,"svg":"<line x1='0' x2='750' y1='602' y2='602' stroke='#2fd08a' stroke-width='5' stroke-dasharray='14 9'/><rect x='560' y='545' width='170' height='46' rx='9' fill='#2fd08a'/><text x='645' y='578' text-anchor='middle' class='lbl' fill='#0b1020'>OBIETTIVO</text>"},
+{"l":3,"at":0.8,"svg":"<path d='M 395 1245 L 395 1130' stroke='#2fd08a' stroke-width='10' stroke-linecap='round'/><polygon points='379,1140 411,1140 395,1112' fill='#2fd08a'/><rect x='330' y='1260' width='130' height='46' rx='9' fill='#2fd08a'/><text x='395' y='1293' text-anchor='middle' class='lbl' fill='#0b1020'>LONG</text>"},
+{"l":6,"at":1.2,"svg":"<circle cx='531' cy='602' r='46' fill='none' stroke='#2fd08a' stroke-width='8'/>"}],
+"stamp":[
+{"l":7,"at":0.3,"to":9,"text":"TARGET ✅","sub":"+2R · +2.008 €","color":"#2fd08a"}],
+"cards":[{"l":4,"at":0.3,"to":6,"color":"#F2A93B","html":"<div class='t'>IL RISCHIO</div><div>🛡️ 1% del conto</div><div>🎯 obiettivo 2%</div>"},
+ {"l":8,"at":0.3,"to":9,"color":"#2fd08a","html":"<div class='t'>DICEMBRE</div><div>❌ ✅</div><div>saldo 105.190 €</div>"}],
+"hook":["HO ASPETTATO","<span class='g'>COM'È FINITA?</span>"],
+"follow":"SEGUI per il prossimo trade","q":["SÌ","NO"]}

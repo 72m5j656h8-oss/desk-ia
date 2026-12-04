@@ -1,0 +1,11 @@
+{"rubric":"PAROLA","sub":"drawdown","follow":"SEGUI per la prossima parola","q":["SÌ","NO"],
+"scenes":[
+"<div class='big c' style='font-size:130px'>DRAWDOWN</div><div class='mid c a' data-at='0.6'>cosa vuol dire?</div>",
+"<svg viewBox='0 0 880 380' style='width:100%'><polyline points='20,300 260,60 520,260 860,40' fill='none' stroke='#eef1f8' stroke-width='10' stroke-linejoin='round'/><line x1='260' y1='60' x2='520' y2='60' stroke='#F2A93B' stroke-width='5' stroke-dasharray='14 10'/><path d='M 520 75 L 520 245' stroke='#ff5a6a' stroke-width='10' stroke-linecap='round'/><polygon points='505,235 535,235 520,262' fill='#ff5a6a'/></svg><div class='mid c' data-at='1.4'>quanto scendi dal <span class='a'>punto più alto</span></div>",
+"<div class='big c' style='font-size:130px'>100 → <span class='r'>95</span></div><div class='mid c a' data-at='2.0'>drawdown del 5%</div>",
+"<div class='emo'>🤫</div><div class='big c'>quello che nessuno ti dice</div>",
+"<div class='mid c'>perdi il</div><div class='big c r' style='font-size:140px'>−50%</div><div class='mid c' data-at='2.0'>per tornare pari ti serve il</div><div class='big c g' style='font-size:140px' data-at='2.6'>+100%</div>",
+"<div class='emo'>🧗</div><div class='mid c'>più scendi</div><div class='big c r' data-at='0.8'>più è dura risalire</div>",
+"<div class='emo'>🛡️</div><div class='big c a'>rischio poco</div><div class='mid c' data-at='0.8'>su ogni trade</div>",
+"<div class='emo'>📊</div><div class='mid c'>il mio drawdown</div><div class='big c a' data-at='0.8'>in ogni report</div>",
+"<div class='mid c'>Lo sapevi?</div>"]}
