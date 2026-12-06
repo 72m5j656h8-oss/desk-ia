@@ -1,0 +1,11 @@
+{"rubric":"ERRORE","sub":"spostare lo stop","follow":"SEGUI per non ripetere i miei errori","q":["SÌ","NO"],
+"scenes":[
+"<div class='emo'>🛑</div><div class='big c'>sposti lo stop?</div><div class='mid c a' data-at='1.0'>quando ti va contro</div>",
+"<div class='emo'>😣</div><div class='mid c'>fa male vedere</div><div class='big c r' data-at='1.0'>il trade in perdita</div>",
+"<svg viewBox='0 0 880 380' style='width:100%'><line x1='20' y1='120' x2='860' y2='120' stroke='#eef1f8' stroke-width='6'/><text x='30' y='105' fill='#eef1f8' font-size='34' font-weight='700'>entrata</text><line x1='20' y1='220' x2='860' y2='220' stroke='#ff5a6a' stroke-width='6' stroke-dasharray='18 10' opacity='.45'/><line x1='20' y1='340' x2='860' y2='340' stroke='#ff5a6a' stroke-width='6' stroke-dasharray='18 10'/><text x='30' y='330' fill='#ff5a6a' font-size='34' font-weight='700'>stop… più giù</text><path d='M 640 225 L 640 320' stroke='#F2A93B' stroke-width='10' stroke-linecap='round'/><polygon points='625,312 655,312 640,338' fill='#F2A93B'/></svg><div class='mid c a' data-at='1.2'>solo un po'…</div>",
+"<div class='emo'>🤔</div><div class='big c'>e sai cosa succede?</div>",
+"<div class='mid c'>rischiavi</div><div class='big c' style='font-size:150px' data-at='0.2'>1</div><div class='mid c' data-at='1.0'>adesso rischi</div><div class='big c r' style='font-size:150px' data-at='1.4'>3</div>",
+"<div class='emo'>💥</div><div class='big c r'>fa molto più male</div>",
+"<div class='mid c'>lo stop si decide</div><div class='big c a' data-at='0.9'>PRIMA di entrare</div>",
+"<div class='mid c'>poi non si tocca</div><div class='big c r' style='font-size:170px' data-at='1.2'>MAI</div>",
+"<div class='mid c'>Ti è mai successo?</div>"]}

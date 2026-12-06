@@ -1,0 +1,11 @@
+{"rubric":"MITO","sub":"una buona strategia non perde mai","follow":"SEGUI per sfatare il prossimo mito","q":["SÌ","NO"],
+"scenes":[
+"<div class='big c' style='font-size:110px'>NON PERDE MAI?</div><div class='mid c a' data-at='0.6'>una strategia buona…</div>",
+"<div class='emo'>❌</div><div class='big c r'>FALSO</div><div class='mid c' data-at='0.9'>il mito che fa smettere dopo 3 stop</div>",
+"<div class='mid c'>anche le migliori</div><div class='big c r' data-at='0.8'>perdono</div><div class='mid c a' data-at='1.9'>spesso</div>",
+"<div class='card'>❌ stop</div><div class='card' data-at='0.6'>❌ stop</div><div class='card' data-at='1.2'>❌ stop</div><div class='mid c a' data-at='1.9'>anche di fila</div>",
+"<div class='emo'>👀</div><div class='big c a'>e qui viene il bello</div>",
+"<div class='mid c'>non conta</div><div class='big c' data-at='0.6'>il singolo trade</div>",
+"<div class='mid c'>conta cosa succede dopo</div><div class='big c a' style='font-size:170px' data-at='0.8'>100</div><div class='mid c' data-at='1.2'>trade</div>",
+"<div class='emo'>🔄</div><div class='mid c'>cambi strategia a ogni stop?</div><div class='big c r' data-at='1.6'>non lo saprai mai</div>",
+"<div class='mid c'>Ne hai mai cambiata una dopo pochi stop?</div>"]}

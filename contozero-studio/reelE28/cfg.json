@@ -1,0 +1,11 @@
+{"rubric":"CURIOSITÀ","sub":"perché si chiama Nasdaq","follow":"SEGUI per la prossima curiosità","q":["SÌ","NO"],
+"scenes":[
+"<div class='big c' style='font-size:150px'>NASDAQ</div><div class='mid c a' data-at='0.6'>perché si chiama così?</div>",
+"<div class='emo'>🔤</div><div class='big c'>è una sigla</div><div class='mid c a' data-at='1.0'>quasi nessuno la sa</div>",
+"<div class='mid c' style='line-height:1.5'><span class='a'>N</span>ational <span class='a'>A</span>ssociation of <span class='a'>S</span>ecurities <span class='a'>D</span>ealers <span class='a'>A</span>utomated <span class='a'>Q</span>uotations</div>",
+"<div class='mid c'>quotazioni automatiche</div><div class='mid c a' data-at='1.4'>dell'associazione</div><div class='mid c' data-at='2.6'>degli operatori di borsa</div>",
+"<div class='emo'>👀</div><div class='big c a'>e qui viene il bello</div>",
+"<div class='big c a' style='font-size:160px'>1971</div><div class='mid c' data-at='1.4'>la prima borsa al mondo</div><div class='big c' data-at='3.2'>senza sala</div><div class='mid c a' data-at='4.4'>solo computer 🖥️</div>",
+"<div class='card'>🗣️ niente urla</div><div class='card' data-at='0.6'>📄 niente fogli</div><div class='card' data-at='1.6'>⚡ tutto elettronico</div>",
+"<div class='big c' style='font-size:140px'>NASDAQ 100</div><div class='mid c' data-at='1.4'>le <span class='a'>100 aziende</span> più grandi</div><div class='mid c' data-at='3.8'>escluse quelle finanziarie 🏦</div>",
+"<div class='mid c'>Lo sapevi?</div>"]}

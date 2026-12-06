@@ -1,0 +1,11 @@
+{"rubric":"PAROLA","sub":"lotto","follow":"SEGUI per la prossima parola","q":["SÌ","NO"],
+"scenes":[
+"<div class='big c' style='font-size:170px'>LOTTO</div><div class='mid c a' data-at='0.5'>cosa vuol dire?</div>",
+"<div class='emo'>📦</div><div class='mid c'>la quantità che</div><div class='big c a' data-at='0.8'>compri o vendi</div>",
+"<div class='mid c'>lotto più grande</div><div class='big c' data-at='1.4'>= più <span class='g'>guadagni</span></div><div class='big c' data-at='2.2'>o più <span class='r'>perdi</span></div>",
+"<div class='emo'>👀</div><div class='big c a'>il trucco che pochi usano</div>",
+"<div class='emo'>🎲</div><div class='big c r'>non a caso</div>",
+"<div class='emo'>🧮</div><div class='mid c'>lo calcolo ogni volta</div><div class='big c a' data-at='1.2'>dallo stop</div>",
+"<div class='card'>↔️ stop lontano → lotto piccolo</div><div class='card' data-at='2.1'>🎯 stop vicino → lotto più grande</div>",
+"<div class='mid c'>rischio sempre</div><div class='big c g' data-at='0.8'>la stessa cifra</div>",
+"<div class='mid c'>Lo calcoli anche tu?</div>"]}

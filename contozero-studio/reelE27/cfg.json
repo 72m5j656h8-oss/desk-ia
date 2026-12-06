@@ -1,0 +1,12 @@
+{"rubric":"LEZIONE","sub":"vincere poco, guadagnare","follow":"SEGUI per la prossima lezione","q":["SÌ","NO"],
+"scenes":[
+"<div class='big c' style='font-size:150px'>4 su 10</div><div class='mid c a' data-at='0.9'>eppure il conto sale?</div>",
+"<div class='mid c'>quanto vinci</div><div class='big c a' data-at='0.8'>contro</div><div class='mid c' data-at='1.4'>quanto perdi</div>",
+"<div class='emo'>❌</div><div class='mid c'>quando perdo</div><div class='big c r' style='font-size:170px' data-at='0.6'>−1</div>",
+"<div class='emo'>✅</div><div class='mid c'>quando vinco</div><div class='big c g' style='font-size:170px' data-at='0.6'>+2</div>",
+"<div class='emo'>👀</div><div class='big c a'>e qui viene il bello</div>",
+"<div class='mid c'>10 trade · ne vinco 4</div><div class='big c g' style='font-size:150px' data-at='3.2'>4 × 2 = +8</div>",
+"<div class='mid c'>ne perdo 6</div><div class='big c r' style='font-size:150px' data-at='0.6'>6 × 1 = −6</div>",
+"<div class='mid c'>risultato</div><div class='big c g' style='font-size:190px' data-at='0.5'>+2</div><div class='mid c' data-at='1.2'>in positivo</div>",
+"<div class='mid c'>non serve avere sempre</div><div class='big c'>ragione</div><div class='big c a' data-at='1.6'>serve perdere poco</div>",
+"<div class='mid c'>Lo sapevi?</div>"]}
