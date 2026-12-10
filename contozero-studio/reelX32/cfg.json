@@ -1,0 +1,11 @@
+{"badge":"TRADE DEL GIORNO","sub":"NAS100 · 10 dic",
+"charts":[{"img":"reelX32/oggi.png","crop":[330,1420],"from":0,"mask":[[728,0,924,2000],[615,1135,760,1195]]}],
+"ov":[
+ {"l":5,"at":0.2,"svg":"<rect x='51' y='403' width='202' height='723' fill='none' stroke='#F2A93B' stroke-width='6' stroke-dasharray='16 9' rx='5'/><rect x='59' y='412' width='110' height='44' rx='9' fill='#F2A93B'/><text x='114' y='444' text-anchor='middle' class='lbl' fill='#0b1020'>ASIA</text><path d='M 470 520 L 500 1080' stroke='#ff5a6a' stroke-width='10' stroke-linecap='round' marker-end='url(#ar)'/>"},
+ {"l":6,"at":0.1,"svg":"<path d='M 517 1270 L 517 1195' stroke='#2fd08a' stroke-width='10' stroke-linecap='round'/><polygon points='501,1205 533,1205 517,1177' fill='#2fd08a'/><rect x='560' y='1220' width='130' height='46' rx='9' fill='#2fd08a'/><text x='625' y='1253' text-anchor='middle' class='lbl' fill='#0b1020'>LONG</text>"}],
+"stamp":[{"l":1,"at":0.8,"to":2,"text":"STOP × 2","sub":"martedì e lunedì","color":"#ff5a6a"}],
+"cards":[
+ {"l":2,"at":1.5,"to":3,"color":"#F2A93B","html":"<div class='t'>IERI</div><div>🎯 sarebbe andato a target</div><div>🚫 non preso: trade già aperto</div>"},
+ {"l":4,"at":0.4,"to":5,"color":"#5b8cff","html":"<div class='t'>REGOLA NUOVA</div><div>☝️ un solo trade aperto</div><div>alla volta</div>"}],
+"hook":["3 STOP DI FILA…","<span class='a'>E ADESSO?</span>"],
+"open":6,"follow":"SEGUI per l'esito domani","q":["SÌ","NO"]}
